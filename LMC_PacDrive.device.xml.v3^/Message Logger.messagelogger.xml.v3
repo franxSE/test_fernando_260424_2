@@ -1,0 +1,11 @@
+__V3_META__
+{
+  "objectGuid": "1fd4ea96-2d06-44e7-9b34-f20d29db56b1",
+  "objectTypeGuid": "c61e3404-5389-49b4-bd39-ecf6671b3b90",
+  "embeddedObjectTypeGuids": [],
+  "properties": {},
+  "subObjects": {}
+}
+__V3_CONTENT__
+<?xml version="1.0" encoding="utf-8"?>
+<Single xml:space="preserve" Type="{c61e3404-5389-49b4-bd39-ecf6671b3b90}" Method="IArchivable" />
